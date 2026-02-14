@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>رمضان كريم</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f3ea;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #8b5e3c;
+        }
+
+        table {
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #e8d8c3;
+        }
+
+        tr:hover {
+            background: #f9f4ef;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌙 رمضان كريم — الدكتورة ديار</h1>
+    <p>كل عام وانتي بخير وصحة وسعادة ✨</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>اليوم</th>
+                <th>رمضان</th>
+            </tr>
+        </thead>
+        <tbody id="calendar"></tbody>
+    </table>
+
+    <script>
+        const days = [
+            "الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"
+        ];
+
+        const calendar = document.getElementById("calendar");
+
+        for (let i = 1; i <= 30; i++) {
+            const row = document.createElement("tr");
+
+            const day = days[i % 7];
+
+            row.innerHTML = `
+    <td>${day}</td>
+    <td>${i}</td>
+  `;
+
+            calendar.appendChild(row);
+        }
+    </script>
+
+</body>
+
+</html>
